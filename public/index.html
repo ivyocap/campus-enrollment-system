@@ -1,0 +1,69 @@
+<!DOCTYPE html>  <html lang="en">  
+    <head>  
+      <meta charset="UTF-8">  
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+          <title>Campus Enrollment System</title>  
+            <link rel="stylesheet" href="style.css">  
+            </head>  
+            <body>  
+              <header class="topbar">  
+                  <div><span class="brand-mark">CE</span><div><h1>Campus Enrollment System</h1><p>Student Services Portal</p></div></div>  
+                      <button id="logoutBtn" class="button button-light hidden">Log out</button>  
+                        </header>    <main class="container">  
+                            <section id="loginView" class="login-card">  
+                                  <div class="eyebrow">WELCOME</div>  
+                                        <h2>Sign in to your account</h2>  
+                                              <p class="muted">Access your enrollment information.</p>  
+                                                    <form id="loginForm">  
+                                                            <label for="username">Username</label>  
+                                                                    <input id="username" name="username" autocomplete="username" required>  
+                                                                            <label for="password">Password</label>  
+                                                                                    <input id="password" name="password" type="password" autocomplete="current-password" required>  
+                                                                                            <button class="button button-primary full-width" type="submit">Log in</button>  
+                                                                                                    <p id="loginMessage" class="message" role="alert"></p>  
+                                                                                                          </form>  
+                                                                                                                <div class="demo-box">  
+                                                                                                                        <strong>Demo accounts</strong>  
+                                                                                                                                <p>Admin: <code>admin</code> / <code>admin123</code></p>  
+                                                                                                                                        <p>Student: <code>student</code> / <code>student123</code></p>  
+                                                                                                                                              </div>  
+                                                                                                                                                  </section>  <section id="appView" class="hidden">  
+                                                                                                                                                    <div class="welcome-row">  
+                                                                                                                                                        <div><div class="eyebrow">DASHBOARD</div><h2 id="welcomeTitle">Welcome</h2><p class="muted" id="roleText"></p></div>  
+                                                                                                                                                            <span class="role-pill" id="rolePill"></span>  
+                                                                                                                                                              </div>  
+                                                                                                                                                                <div class="stats-grid">  
+                                                                                                                                                                    <article class="stat-card"><span>Total applications</span><strong id="totalCount">0</strong></article>  
+                                                                                                                                                                        <article class="stat-card"><span>Pending</span><strong id="pendingCount">0</strong></article>  
+                                                                                                                                                                            <article class="stat-card"><span>Approved</span><strong id="approvedCount">0</strong></article>  
+                                                                                                                                                                                <article class="stat-card"><span>Rejected</span><strong id="rejectedCount">0</strong></article>  
+                                                                                                                                                                                  </div>  
+
+                                                                                                                                                                                    <section id="applyCard" class="panel">  
+                                                                                                                                                                                        <div class="panel-heading"><div><h3>New enrollment application</h3><p class="muted">Enter your information below.</p></div></div>  
+                                                                                                                                                                                            <form id="enrollmentForm" class="form-grid">  
+                                                                                                                                                                                                  <div><label for="course">Course / Program</label><select id="course" required><option value="">Select course</option><option>BS Information Systems</option><option>BS Information Technology</option><option>BS Computer Science</option><option>BS Business Administration</option><option>BS Education</option></select></div>  
+                                                                                                                                                                                                        <div><label for="yearLevel">Year level</label><select id="yearLevel" required><option value="">Select year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select></div>  
+                                                                                                                                                                                                              <div><label for="schoolYear">School year</label><input id="schoolYear" value="2026-2027" required></div>  
+                                                                                                                                                                                                                    <div class="form-action"><button class="button button-primary" type="submit">Submit application</button></div>  
+                                                                                                                                                                                                                        </form>  
+                                                                                                                                                                                                                            <p id="enrollmentMessage" class="message" role="status"></p>  
+                                                                                                                                                                                                                              </section>  
+
+                                                                                                                                                                                                                                <section class="panel">  
+                                                                                                                                                                                                                                    <div class="panel-heading"><div><h3>Enrollment records</h3><p class="muted">Track application status and details.</p></div></div>  
+                                                                                                                                                                                                                                        <div class="table-wrap"><table><thead><tr><th>ID</th><th>Student</th><th>Course</th><th>Year</th><th>School year</th><th>Status</th><th id="actionHeader">Action</th></tr></thead><tbody id="enrollmentRows"></tbody></table></div>  
+                                                                                                                                                                                                                                            <p id="emptyEnrollments" class="empty hidden">No enrollment records yet.</p>  
+                                                                                                                                                                                                                                              </section>  
+
+                                                                                                                                                                                                                                                <div class="lower-grid">  
+                                                                                                                                                                                                                                                    <section class="panel"><div class="panel-heading"><h3>Notifications</h3></div><ul id="notificationList" class="simple-list"></ul></section>  
+                                                                                                                                                                                                                                                        <section class="panel" id="activityPanel"><div class="panel-heading"><h3>Activity log</h3></div><ul id="activityList" class="simple-list"></ul></section>  
+                                                                                                                                                                                                                                                          </div>  
+                                                                                                                                                                                                                                                            <p class="footer-note">Campus Enrollment System · IS104 Project Demo</p>  
+                                                                                                                                                                                                                                                            </section>
+
+                                                                                                                                                                                                                                                              </main>  
+                                                                                                                                                                                                                                                                <script src="script.js"></script>  
+                                                                                                                                                                                                                                                                </body>  
+                                                                                                                                                                                                                                                                </html>

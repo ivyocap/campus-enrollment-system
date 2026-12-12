@@ -1,0 +1,13 @@
+{
+  "name": "campus-enrollment-system",
+  "version": "1.0.0",
+  "description": "A simple Campus Enrollment System for an IS104 project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

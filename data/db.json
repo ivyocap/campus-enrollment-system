@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Administrator",
+      "username": "admin",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Juan Dela Cruz",
+      "username": "student",
+      "password": "703b0a3d6ad75b649a28adde7d83c6251da457549263bc7ff45ec709b0a8448b",
+      "role": "student"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 2,
+      "studentId": 2,
+      "studentName": "Juan Dela Cruz",
+      "course": "BS Information Systems",
+      "yearLevel": "2nd Year",
+      "schoolYear": "2026-2027",
+      "status": "Pending",
+      "createdAt": "2026-12-12T03:08:02.816Z"
+    },
+    {
+      "id": 1,
+      "studentId": 2,
+      "studentName": "Juan Dela Cruz",
+      "course": "BS Information Systems",
+      "yearLevel": "1st Year",
+      "schoolYear": "2026-2027",
+      "status": "Approved",
+      "createdAt": "2026-12-12T02:06:16.622Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 2,
+      "userId": 2,
+      "message": "Your enrollment application was submitted and is pending review.",
+      "createdAt": "2026-12-12T03:08:02.816Z",
+      "read": false
+    },
+    {
+      "id": 1,
+      "userId": 2,
+      "message": "Your enrollment application #1 is now Approved.",
+      "createdAt": "2026-12-12T03:05:24.790Z",
+      "read": false
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": 6,
+      "user": "student",
+      "action": "Submitted enrollment #2",
+      "createdAt": "2026-12-12T03:08:02.816Z"
+    },
+    {
+      "id": 5,
+      "user": "student",
+      "action": "Logged in",
+      "createdAt": "2026-12-12T03:06:31.448Z"
+    },
+    {
+      "id": 4,
+      "user": "admin",
+      "action": "Logged out",
+      "createdAt": "2026-12-12T03:06:13.234Z"
+    },
+    {
+      "id": 3,
+      "user": "admin",
+      "action": "Changed enrollment #1 status to Approved",
+      "createdAt": "2026-12-12T03:05:24.790Z"
+    },
+    {
+      "id": 2,
+      "user": "admin",
+      "action": "Logged in",
+      "createdAt": "2026-12-12T03:04:30.002Z"
+    },
+    {
+      "id": 1,
+      "user": "System",
+      "action": "System initialized",
+      "createdAt": "2026-12-12T02:06:16.622Z"
+    }
+  ],
+  "nextEnrollmentId": 3,
+  "nextNotificationId": 3,
+  "nextLogId": 7
+}
